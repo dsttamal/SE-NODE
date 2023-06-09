@@ -1,5 +1,5 @@
-.env
 /package-lock.json
 yarn.lock
 node_modules
 prisma/migrations
+config.bat
